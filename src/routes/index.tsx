@@ -45,13 +45,13 @@ const EXT = { target: "_blank", rel: "noopener noreferrer" } as const;
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Hemant Goyal — Frontend Developer" },
+      { title: "Hemant Goyal | Frontend Developer" },
       {
         name: "description",
         content:
           "Frontend Developer specialising in React.js. Explore projects, tech stack, experience and get in touch with Hemant Goyal.",
       },
-      { property: "og:title", content: "Hemant Goyal — Frontend Developer" },
+      { property: "og:title", content: "Hemant Goyal | Frontend Developer" },
       {
         property: "og:description",
         content:
@@ -170,7 +170,7 @@ const EDUCATION = [
   {
     title: "Bachelor of Computer Applications",
     place: "Maa Shakumbari University",
-    year: "2026",
+    year: "2025",
   },
   { title: "Intermediate", place: "RVM Inter College", year: "2021" },
 ];
@@ -596,9 +596,9 @@ function Hero() {
               Hemant <span className="text-gradient animate-gradient-pan">Goyal</span>
             </h1>
             <div className="mt-4 flex items-baseline gap-3">
-              <span className="text-lg text-muted-foreground sm:text-xl">
+              {/* <span className="text-lg text-muted-foreground sm:text-xl">
                 I'm a
-              </span>
+              </span> */}
               <TypedRoles />
             </div>
             <p className="mt-6 max-w-xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">
