@@ -168,11 +168,13 @@ const CERTS = [
 
 const EDUCATION = [
   {
-    title: "Bachelor of Computer Applications",
-    place: "Maa Shakumbari University",
-    year: "2025",
+    title: "Master of Computer Applications",
+    place: "Integral University",
+    year: "2026 - 2028",
   },
-  { title: "Intermediate", place: "RVM Inter College", year: "2021" },
+  { title: "Bachelor of Computer Applications",
+    place: "Maa Shakumbari University",
+    year: "2022 - 2025" },
 ];
 
 const STATS = [
