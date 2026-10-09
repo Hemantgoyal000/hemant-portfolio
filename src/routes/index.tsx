@@ -117,28 +117,45 @@ const PROJECTS = [
     tech: ["React.js", "Tailwind CSS", "REST API"],
     features: ["Doctor Search", "CRUD", "Responsive UI", "API Integration"],
     accent: "from-[#3B82F6] via-[#8B5CF6] to-[#06B6D4]",
-    github: "https://github.com/Hemantgoyal000",
+    github: "https://github.com/Hemantgoyal000/Appointment-Booking-System",
     demo: "https://appointment-booking-system-kappa.vercel.app/",
     image:
       "https://image.thum.io/get/width/1200/crop/720/https://appointment-booking-system-kappa.vercel.app/",
   },
   {
-    title: "Obys Agency Clone",
+    title: "MERN Food Reels Platform",
     description:
-      "A pixel-precise clone of the award-winning Obys agency site with smooth GSAP scroll animations.",
-    tech: ["HTML", "CSS", "JavaScript", "GSAP"],
+      "A MERN stack food discovery platform where users can explore food reels, like and save videos, and food partners can upload and manage their food content.",
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
     features: [
-      "Smooth Animations",
-      "Interactive Scrolling",
-      "Responsive",
-      "Modern UI",
+      "User Authentication",
+      "Food Reels Feed",
+      "Like & Save Functionality",
+      "REST API Integration",
     ],
     accent: "from-[#8B5CF6] via-[#06B6D4] to-[#3B82F6]",
-    github: "https://github.com/Hemantgoyal000",
-    demo: "https://hemantgoyal000.github.io/Obys-Clone/",
+    github: "https://github.com/Hemantgoyal000/Reel-food-App",
+    demo: "https://reel-food-app-frontend.onrender.com/",
     image:
-      "https://image.thum.io/get/width/1200/crop/720/https://hemantgoyal000.github.io/Obys-Clone/",
+      "https://image.thum.io/get/width/1200/crop/720/https://reel-food-app-frontend.onrender.com/",
   },
+  // {
+  //   title: "Obys Agency Clone",
+  //   description:
+  //     "A pixel-precise clone of the award-winning Obys agency site with smooth GSAP scroll animations.",
+  //   tech: ["HTML", "CSS", "JavaScript", "GSAP"],
+  //   features: [
+  //     "Smooth Animations",
+  //     "Interactive Scrolling",
+  //     "Responsive",
+  //     "Modern UI",
+  //   ],
+  //   accent: "from-[#8B5CF6] via-[#06B6D4] to-[#3B82F6]",
+  //   github: "https://github.com/Hemantgoyal000/Obys-Clone",
+  //   demo: "https://hemantgoyal000.github.io/Obys-Clone/",
+  //   image:
+  //     "https://image.thum.io/get/width/1200/crop/720/https://hemantgoyal000.github.io/Obys-Clone/",
+  // },
 ];
 
 const LEARNING = [
